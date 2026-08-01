@@ -39,8 +39,10 @@ const parent = React.createElement(
 
 );
 //HTML ke andr div ek container hai jisme react component render krna hai
+// ye vo div get kr rahe jaha componnet render krna hai and react create kiya
 
-const root = ReactDOM.createRoot(document.getElementById("root"));// ye vo div get kr rahe jaha componnet render krna hai and react create kiya
-root.render(parent);//apne coponent ko render krwake us khali div me bejh dege
+const root = ReactDOM.createRoot(document.getElementById("root"));
+//apne coponent ko render krwake us khali div me bejh dege
+root.render(parent);
 //root.render - is root.render ka mtlb mujhe id="root" wala div mill gaya hai ab jo bhi component(parent :is code mein) diya hai usko is div ke andr render kr do
 
