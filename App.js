@@ -1,3 +1,6 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+
 /** we wanna create NESTED ELEMENT
  *  1st tag =    <div id="parent">
  *    2nd tag=   <div id="child">

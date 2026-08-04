@@ -1,0 +1,28 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "Namaste React course",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ojha027/namaste-react.git"
+  },
+  "author": "Shivam Ojha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ojha027/namaste-react/issues"
+  },
+  "homepage": "https://github.com/Ojha027/namaste-react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "browserslist": [
+    "last 2 Chrome versions"
+  ]
+}
