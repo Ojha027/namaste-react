@@ -1,0 +1,48 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: pink;
+
+  border: 1px solid black;
+}
+.logo {
+  height: 100px;
+  width: 150px;
+}
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.navbar ul li {
+  font-size: 20px;
+}
+.body {
+  margin: 10px;
+  height: auto;                                                       
+  width: 150px;
+}
+.cardimg {
+  height: 100px;
+  width: 100%;
+}
+.restucard {
+  font-size: 11px;
+   border: 1px solid black;
+   border-radius: 5px;
+}
+.restucard:hover {
+  cursor: pointer;
+  border: 2px solid black;
+}
+
+.card h3 {
+  font-size: 13px;
+  text-align: center;
+}
+.restu-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
