@@ -18,3 +18,14 @@
 -HTTPs
 -Tree Shaking - remove unused code
 -Different dev and prod bundles
+
+
+
+
+
+onClick={() => {
+            
+            setList( restaurant.filter((res) => {
+              return res.info.avgRating > 4;
+            }))
+          }}

@@ -46,3 +46,24 @@
   flex-wrap: wrap;
   gap: 20px;
 }
+.filtr-btn{
+  background-color:beige;
+  width:100%;
+  margin-bottom: 20px;
+  text-align: left;
+}
+.img-gif {
+  padding: auto;
+}
+    
+.shimer-card {
+  width: 200px;
+  height: 300px;
+  margin: 20px;
+  background-color: #f0f0f0;
+  border:black;
+}
+.shimmer-conatiner {
+  flex-wrap: wrap;
+  display: flex;
+}
